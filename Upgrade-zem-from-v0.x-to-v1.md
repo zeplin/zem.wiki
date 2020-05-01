@@ -6,7 +6,7 @@ In case you’re using an older version of zem, here’s what to do update your 
 
 First, update the zem dependency of your extension using the following command:
 ```sh
-    npm i -D zem@latest
+    npm i -S zem@latest
 ```
 
 Then, copy the test module from to zem’s extensions template to your extensions source directory:
